@@ -1,0 +1,67 @@
+/*Aqui começa o Root CSS*/
+:root{
+    --dourado: #EFA243;
+    --rosado: #F2DCC9;
+    --cinzento: #f0e8e0;
+    --marrombombom: #260101;
+    --bege: #E5B476;
+}
+/* Aqui termina o root */
+
+body{
+    background: var(--cinzento);
+}
+
+h1{
+    font-size: 70px;
+    text-align: center;
+    color: var(--dourado);
+}
+
+hr{
+    width: 80%;
+    height: 3px;
+    background: var(--marrombombom);
+    border: none; /* Remove a borda padrão para a cor ficar visível */
+}
+
+p{
+    width: 80%;
+    color: var(--marrombombom);
+    margin: auto;
+    text-align: justify;
+    font-size: 20px;
+}
+
+/* ALINHAMENTO DAS IMAGENS */
+.caixinha {
+    display: flex;             /* Transforma a caixinha em container flexível */
+    justify-content: center;   /* Centraliza as imagens na horizontal */
+    align-items: center;       /* Alinha as imagens na vertical */
+    gap: 20px;                 /* Espaço igual entre cada imagem */
+    margin: 30px auto;         /* Centraliza a div na página com margem em cima/baixo */
+    flex-wrap: wrap;           /* Permite que as imagens dobrem de linha em telas menores */
+}
+
+img{
+    height: 300px;
+    border-radius: 8px;
+    margin: 0;                 /* Removido as margens individuais para o flexbox controlar */
+    filter: grayscale(100%);
+    transition: 0.6s;          /* Movido para cá para a animação ser suave na ida e na volta */
+}
+
+img:hover{
+    filter: grayscale(0%);
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px var(--bege); /* Corrigida a variável de --terra para --dourado */
+    cursor: pointer;
+}
+
+video{
+    width: 80%;
+    margin: auto;
+    display: block;
+    border-radius: 8px;
+    cursor: pointer;
+}
