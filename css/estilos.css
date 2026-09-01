@@ -1,7 +1,4 @@
-@font-face {
-    font-family: "Avermonthouse";
-    src: url("AvermontHouse_PERSONAL_USE_ONLY.otf") format("opentype");
-}
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&display=swap');
 
 :root {
     --gema: #F2C12E;
@@ -20,7 +17,7 @@ body {
     margin: 0;
     padding: 0;
     min-height: 100vh;
-    font-family: sans-serif; /* Define uma fonte padrão simples para os outros textos */
+    font-family: sans-serif; /* Fonte padrão simples para o corpo */
     background-image: linear-gradient(
         to bottom,
         var(--preto) 0%,
@@ -34,14 +31,14 @@ h1 {
     font-size: 60px;
     text-align: center;
     color: var(--dourado);
-    font-family: "Avermonthouse", sans-serif; /* Fonte aplicada aqui */
+    font-family: 'Cinzel', serif; /* Fonte especial apenas no h1 */
 }
 
 h3 {
     font-size: 35px;
     text-align: center;
     color: var(--dourado);
-    font-family: "Avermonthouse", sans-serif; /* Fonte aplicada aqui */
+    font-family: 'Cinzel', serif; /* Fonte especial apenas no h3 */
 }
 
 h4 {
