@@ -72,14 +72,10 @@ p {
 .caixinha {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 20px;
     margin: 30px auto;
     flex-wrap: wrap;
-    display: flex;             
-    align-items: center;       
-    gap: 20px;                 
-    margin: 30px auto;        
-    flex-wrap: wrap;           
 }
 
 img {
